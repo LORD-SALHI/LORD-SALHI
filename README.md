@@ -20,9 +20,13 @@
 
 ### 🚀 Projets phares
 
+| Projet | Description | Ce que j'ai fait |
+|---|---|---|
 | [**PULSE**](https://github.com/darkiller03/secure-iomt-platform) | Plateforme de simulation de cybersécurité IoMT (dispositifs médicaux connectés) : MQTT, Docker, IDS par Isolation Forest | J'ai développé le simulateur d'objets IoMT et les scripts d'attaque (injection de données, spoofing, DoS) |
+| [**AgeOfEmpire**](https://github.com/LORD-SALHI/AgeOfEmpire) | Simulateur de batailles médiévales en Python : généraux IA qui s'affrontent, tournois automatisés, rendu terminal + Pygame, sauvegardes, validation par les lois de Lanchester (projet d'équipe, INSA CVL, 2025–2026) | J'ai co-dirigé le projet : répartition des tâches, suivi de l'avancement et intégration des modules |
 | [**P2P-MedievAI**](https://github.com/darkiller03/P2P-MedievAI) | Version réseau du simulateur : plusieurs instances communiquent en pair-à-pair (P2P) | J'ai conçu le format des messages et implémenté le protocole réseau |
 | [**iac-project-flask**](https://github.com/eliz-elie7/iac-project-flask) | Application Flask déployée en Infrastructure as Code (Docker Compose, worker, base de données) | J'ai automatisé le déploiement avec **Ansible** et refait l'interface en style cyber |
+
 ---
 
 ### 🧰 Stack
