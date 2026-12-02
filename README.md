@@ -14,7 +14,7 @@
 - 📐 Parcours : classe préparatoire **MP** → INSA CVL
 - 🔴 Objectif : la **cybersécurité offensive** (pentest, red team, sécurité applicative)
 - 🔍 Je recherche un **stage d'assistant ingénieur de 4 mois minimum à partir d'avril 2027** en cybersécurité, sécurité applicative ou DevSecOps
-- 🌍 Arabe · Français · Anglais (B2)
+- 🌍 · Français · Anglais (C1)
 
 ---
 
